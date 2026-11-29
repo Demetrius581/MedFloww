@@ -1,0 +1,3 @@
+import CrudPage from '../components/CrudPage'
+import { StatusBadge } from '../components/Ui'
+export default function Rooms(){return <CrudPage config={{table:'rooms',title:'Salas',subtitle:'Cadastre os espaços de atendimento da clínica.',singular:'Sala',searchField:'name',fields:[{name:'name',label:'Nome da sala',required:true,placeholder:'Ex.: Consultório 01'},{name:'description',label:'Descrição',type:'textarea'},{name:'active',label:'Sala ativa',type:'checkbox'}],defaults:{name:'',description:'',active:true},columns:[{key:'name',label:'Sala'},{key:'description',label:'Descrição'},{key:'active',label:'Situação',render:r=><StatusBadge status={r.active?'ativo':'inativo'}/>} ]}}/>}
