@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
-import { Activity, CalendarCheck, CalendarClock, CheckCircle2, Users, Stethoscope, ArrowUpRight } from 'lucide-react'
+import { Activity, CalendarClock, CheckCircle2, Users, Stethoscope, ArrowUpRight } from 'lucide-react'
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { Link } from 'react-router-dom'
-import { EmptyState, Loading, PageHeader, StatusBadge } from '../components/Ui'
+import { EmptyState, Loading, PageHeader } from '../components/Ui'
 
 type Counts = { patients: number; doctors: number; scheduled: number; completed: number }
 
