@@ -21,7 +21,7 @@ export default function Login() {
  const setDemoMode=useAppStore((state)=>state.setDemoMode)
 
  function changeMode(next:Mode){setMode(next);setError('');setMessage('')}
- function continueDemo(){setUser(null);setDemoMode(true);navigate('/')}
+ async function continueDemo(){if(supabase) await supabase.auth.signOut();setUser(null);setDemoMode(true);navigate('/')}
 
  async function submit(e:React.FormEvent){
   e.preventDefault();setError('');setMessage('')
